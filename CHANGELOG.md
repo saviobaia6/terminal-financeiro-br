@@ -9,3 +9,8 @@
 - Segurança e qualidade (Prompt 06): revisão documentada, validações, backup exportável, CI e suíte de testes executada com evidência.
 
 Regras permanentes: dado sempre com fonte, data/hora e status; nada simulado como real; fase só avança com aprovação.
+
+## 28/12/2026 — Sávio Finanças Integrado (Comandos 01–09)
+- Inventário técnico, design system azul profundo, motor decimal, tipos unificados.
+- Dashboard com ocultar valores, carteira integrada com idempotência, IA ampliada, unificação e auditoria final P0–P3.
+- Testes: 51 aprovados, 0 falhas. Firebase/PWA/Gemini não adotados, registrados sem simular.
