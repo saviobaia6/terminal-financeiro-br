@@ -64,3 +64,9 @@ Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pess
 - Sem aba Lançar.
 - Clientes com itens comprados descritos; módulos de análise de investimentos restaurados.
 - Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
+
+## 29/12/2026 — Telas atualizadas
+- Prompt de telas atualizadas aplicado com auditoria visual; correção posterior remove novamente a aba Lançar.
+- Rendas, Despesas, Boletos, Clientes, Bancos, Retiradas, Gráficos e Investimentos completos por ambiente.
+- Avisos de vencimento, letra ajustável e acesso aos dados restrito ao dono.
+- Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.

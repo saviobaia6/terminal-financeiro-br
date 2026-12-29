@@ -36,3 +36,11 @@ O prompt/comando usado para especificar o terminal está em [COMANDO.md](COMANDO
 ## Atualização 29/12/2026
 
 Finance IA com ambientes separados, boletos/avisos, extrato por cartão e terminal de investimentos por corretora. Este repositório contém só documentação pública, sem dados pessoais, valores, clientes, posições ou imagens.
+
+## Telas atualizadas (29/12/2026)
+
+- Ambientes Pessoal, Alfa Serviços e Consolidada (só consulta), sem aba Lançar: lançamentos pelos formulários de cada tela.
+- Rendas Lista/Por mês com tabela fonte × meses; Despesas por mês; Boletos em calendário/lista com ficha; Clientes com itens comprados; Bancos, Retiradas e Gráficos.
+- Investimentos por corretora com Análise, Risco, Filtro, Realocar, Movimentações, Mercado, Proventos e Laboratório.
+- Cartões movimentáveis, tamanho de letra configurável, sininho de avisos e olho para esconder valores.
+- Acesso aos dados restrito ao dono; documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
