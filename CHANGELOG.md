@@ -47,3 +47,12 @@ Regras permanentes: dado sempre com fonte, data/hora e status; nada simulado com
 - Despesas fixas alimentadas pelos dados do Drive; item sem valor confirmado fica "A confirmar", fora das somas.
 
 Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pessoais, saldos ou posições.
+
+## 29/12/2026 — Finance IA partes 1–7 e auditoria
+- Ambientes Pessoal, Alfa Serviços e Consolidada separados; consolidada só consulta.
+- Letra e tela ajustável, sininho/notificações, avisos de vencimento e boletos por faixa.
+- Rendas, Despesas fixas/variáveis, Bancos, Clientes, Retiradas e Gráficos por ambiente.
+- Extrato por cartão para escolher, sem duplicar compra e pagamento de fatura.
+- Investimentos por corretora: Resumo, Ações e fundos, Renda fixa, Análise, Risco, Filtro, Realocar, Movimentações, Mercado, Proventos e Laboratório.
+- Auditoria de telas, fontes e overflow mobile; dado ausente como Sem dados/A confirmar/Parcial.
+- Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.

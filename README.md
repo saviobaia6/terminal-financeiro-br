@@ -32,3 +32,7 @@ Identidade **Finance IA**, da Alfa Serviços — Gestão Financeira Inteligente.
 ## Comando de criação
 
 O prompt/comando usado para especificar o terminal está em [COMANDO.md](COMANDO.md).
+
+## Atualização 29/12/2026
+
+Finance IA com ambientes separados, boletos/avisos, extrato por cartão e terminal de investimentos por corretora. Este repositório contém só documentação pública, sem dados pessoais, valores, clientes, posições ou imagens.
