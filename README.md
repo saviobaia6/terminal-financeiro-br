@@ -2,15 +2,24 @@
 
 Terminal financeiro pessoal para celular, inspirado no [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) (inspiração de conceito, sem cópia de código) e adaptado ao mercado brasileiro.
 
+Identidade **Finance IA**, da Alfa Serviços — Gestão Financeira Inteligente. Planeje • Controle • Cresça.
+
+## Ambientes
+
+- **Conta Pessoal (CPF)**, **Conta Empresarial (CNPJ)** e **Visão Consolidada (CPF + CNPJ)**, separados; o consolidado só soma para consulta e repasses entre CPF/CNPJ não são renda nem despesa.
+- Tela inicial "O que você quer ver?" com 4 opções (Pessoal, Empresarial, Consolidada e Rendas), patrimônio e movimento do mês em cada cartão.
+- Patrimônio líquido = contas + investimentos − faturas em aberto. Fatura parcial entra com selo Parcial; limite de cartão fora do patrimônio.
+
 ## Telas
 
-1. **Painel do dia** — Ibovespa, IFIX, dólar, euro, Selic, CDI, IPCA e Bitcoin, com fonte e horário da cotação.
-2. **Minha carteira** — posições (ações, FIIs, Tesouro Direto, CDB, fundos), preço médio, valor atual, lucro/prejuízo e alocação por classe e corretora.
-3. **Watchlist** — ativos acompanhados com alerta de preço.
-4. **Proventos** — dividendos e JCP recebidos e a receber, por mês.
-5. **Renda fixa** — Tesouro, CDB/LCI/LCA, vencimentos e simulador de juros compostos com IR regressivo.
-6. **Notícias e agenda** — mercado brasileiro, agro e agenda econômica (Copom, IPCA).
-7. **Análise** — relatório em 6 seções no padrão de analista financeiro, só com dados reais da carteira.
+1. **Início** — patrimônio líquido, resultado, contas, cartões e investido, com olho para esconder valores.
+2. **Finanças** — Rendas (salários e entradas por fonte × meses, CPF/CNPJ separados), Despesas (fixas e variáveis, Pago + A pagar + No cartão), Contas, Cartões com faturas mês a mês e calendário.
+3. **Investimentos** — posições por corretora (ações, FIIs, Tesouro, CDB, fundos), preço médio, retorno total com proventos, alocação e edição ao segurar na posição.
+4. **Mercado** — Ibovespa, IFIX, dólar, euro, Selic, CDI, IPCA e Bitcoin, com fonte e horário da cotação.
+5. **Proventos** — dividendos, JCP e rendimentos recebidos e a receber, creditados na conta de investimento.
+6. **Renda fixa** — Tesouro, CDB/LCI/LCA, vencimentos e simulador de juros compostos com IR regressivo.
+7. **Laboratório** — simulação rotulada, sem alterar a carteira real.
+8. **Análise** — relatório em 6 seções no padrão de analista financeiro, só com dados reais da carteira.
 
 ## Princípios
 

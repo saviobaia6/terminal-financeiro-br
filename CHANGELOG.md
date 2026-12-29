@@ -14,3 +14,36 @@ Regras permanentes: dado sempre com fonte, data/hora e status; nada simulado com
 - Inventário técnico, design system azul profundo, motor decimal, tipos unificados.
 - Dashboard com ocultar valores, carteira integrada com idempotência, IA ampliada, unificação e auditoria final P0–P3.
 - Testes: 51 aprovados, 0 falhas. Firebase/PWA/Gemini não adotados, registrados sem simular.
+
+## 28/12/2026 — V2 a V10
+- V2/V3: refinamento visual Inter + IBM Plex Mono, mobile-first, navegação inferior, cabeçalho adaptativo.
+- Multi-corretora: seletor por instituição, retorno total, comparativo CDI/IPCA/Ibovespa, Laboratório de simulação rotulado.
+- V5: rolagem contida, gráficos reais, probabilidades com metodologia e Monte Carlo, filtros reais, alertas com rearme, relatório de auditoria. Testes 68/68.
+- V6: importação conferida CSV/OFX com prévia e duplicidades; Drive sem conexão simulada.
+- V7: biblioteca de 15 instituições com ícone reutilizável e fallback.
+- V8: experiência mobile do Sávio Finanças IA, visual padrão Clear/Rico, seletor corrigido. Testes 71/71.
+- V9/V10: aba FINANÇAS (Salário e Rendas, Cartões, Contas, Resumo) e central INVESTIMENTOS, menu agrupado, calendário de movimentações.
+
+## 28–29/12/2026 — Ambientes, contas e cartões
+- Ambientes Pessoal (CPF), Empresa (CNPJ) e Visão Consolidada separados no servidor; consolidado só soma para consulta e repasses entre CPF/CNPJ não contam como renda nem despesa.
+- Patrimônio líquido = contas + investimentos − faturas em aberto; fatura parcial entra com selo Parcial; limite de cartão fora do patrimônio.
+- Conta corrente e conta de investimento separadas por instituição, caixa contado uma vez; logos das instituições com fallback tipográfico.
+- Cartões com meses por setas/chips, mini-calendário de fechamento (F) e vencimento (V), compras por fatura e pagamento sem duplicar despesa.
+
+## 28–29/12/2026 — Finance IA (Alfa Serviços)
+- Identidade visual Finance IA: símbolo A em SVG, slogan "Gestão Financeira Inteligente", assinatura "Planeje • Controle • Cresça", paleta azul/ciano/verde/roxo/dourado.
+- Tela inicial "O que você quer ver?" com 4 opções: Conta Pessoal, Conta Empresarial, Visão Consolidada e Rendas, cada cartão com patrimônio e movimento do mês (entradas, despesas, sobra).
+- Olho global esconde todos os valores; sem lançamento aparece "Sem dados", nunca zero inventado.
+- Tocar no logo Finance IA abre a tela de ambientes; cartão de patrimônio também na aba Investimentos; segurar numa posição abre a edição dela.
+
+## 28–29/12/2026 — Rendas
+- Aba Rendas com lançar/editar/excluir, "Recebi", repetir mensal e repasse entre contas; tabela por fonte × meses igual às planilhas de origem, CPF e CNPJ separados.
+- Dividendos, JCP e rendimentos vão para a conta de investimento, fora da Renda.
+
+## 28–29/12/2026 — Despesas
+- Aba Despesas ao lado de Rendas: fixas (mesmo valor, valor que muda, parcelada) e variáveis, com filtro e total do mês = Pago + A pagar + No cartão.
+- "Para pagar no mês" = contas a pagar + faturas; compra no cartão conta uma vez, pagar a fatura não duplica.
+- Geração do mês seguinte sem duplicar; edição com "Só este mês / Este e os próximos"; importação de planilha com prévia editável e anti-duplicação.
+- Despesas fixas alimentadas pelos dados do Drive; item sem valor confirmado fica "A confirmar", fora das somas.
+
+Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pessoais, saldos ou posições.
