@@ -70,3 +70,9 @@ Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pess
 - Rendas, Despesas, Boletos, Clientes, Bancos, Retiradas, Gráficos e Investimentos completos por ambiente.
 - Avisos de vencimento, letra ajustável e acesso aos dados restrito ao dono.
 - Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
+
+## 29/12/2026 — Ações B3 Fase 1
+- Cadastro B3, classificação confirmada, cotação com fonte/atraso e calendário B3.
+- Impostos em tabela com vigência editável.
+- Fases 2–6 aguardando aprovação.
+- Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.

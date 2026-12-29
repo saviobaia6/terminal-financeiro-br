@@ -44,3 +44,11 @@ Finance IA com ambientes separados, boletos/avisos, extrato por cartão e termin
 - Investimentos por corretora com Análise, Risco, Filtro, Realocar, Movimentações, Mercado, Proventos e Laboratório.
 - Cartões movimentáveis, tamanho de letra configurável, sininho de avisos e olho para esconder valores.
 - Acesso aos dados restrito ao dono; documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
+
+## Ações B3 — Fase 1 (29/12/2026)
+
+- Cadastro B3 por ativo: nome, classe, setor, situação com data e códigos antigos; fracionário soma no lote padrão.
+- Classificação confirmada pelo usuário, sem inferir classe só pelo final do código.
+- Cotação com variação, máxima/mínima, fonte e selo Com atraso/Fechamento/Fechado pelo calendário da B3, nunca tempo real.
+- Tabela de impostos com vigência, editável, fora do código.
+- Fases seguintes só com aprovação. Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
