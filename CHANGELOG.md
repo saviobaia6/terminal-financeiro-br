@@ -1,4 +1,4 @@
-# Changelog — Terminal Financeiro BR
+# Changelog — Sávio Finanças 2 Mobile
 
 ## 28/12/2026 — Série de prompts 01–06 concluída
 - Auditoria técnica completa (Prompt 01) e arquitetura modular proposta (Prompt 02).
@@ -55,4 +55,12 @@ Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pess
 - Extrato por cartão para escolher, sem duplicar compra e pagamento de fatura.
 - Investimentos por corretora: Resumo, Ações e fundos, Renda fixa, Análise, Risco, Filtro, Realocar, Movimentações, Mercado, Proventos e Laboratório.
 - Auditoria de telas, fontes e overflow mobile; dado ausente como Sem dados/A confirmar/Parcial.
+- Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
+
+## 29/12/2026 — Sávio Finanças 2 Mobile
+- Repositório atualizado com o nome Sávio Finanças 2 Mobile.
+- Calendário de pagamentos/agenda e calendário de boletos.
+- Cartões movimentáveis e configuração de tamanho de letra.
+- Sem aba Lançar.
+- Clientes com itens comprados descritos; módulos de análise de investimentos restaurados.
 - Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.

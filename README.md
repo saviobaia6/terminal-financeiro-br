@@ -1,6 +1,6 @@
-# Terminal Financeiro BR
+# Sávio Finanças 2 Mobile
 
-Terminal financeiro pessoal para celular, inspirado no [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) (inspiração de conceito, sem cópia de código) e adaptado ao mercado brasileiro.
+Terminal financeiro pessoal para celular — Sávio Finanças 2 Mobile, inspirado no [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) (inspiração de conceito, sem cópia de código) e adaptado ao mercado brasileiro.
 
 Identidade **Finance IA**, da Alfa Serviços — Gestão Financeira Inteligente. Planeje • Controle • Cresça.
 
