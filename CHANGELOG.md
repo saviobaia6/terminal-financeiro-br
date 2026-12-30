@@ -83,3 +83,11 @@ Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pess
 - Investimentos detalhado e organizado por corretora e classe, com posição a posição; redesign da aba CPF/Investimentos.
 - Integração de cotações via brapi.dev em lote, com fonte, horário e selo de atraso; chave guardada só no servidor do terminal, nunca no código ou neste repositório.
 - Documentação pública sem dados pessoais, valores, clientes, posições, imagens ou chaves.
+
+## 30/12/2026 — Fontes de cotação gratuitas e cartão da carteira
+- Somente planos gratuitos: intradiário com cache de 30 minutos, fechamento uma vez por dia útil após 18h30, uma consulta por código sem repetir entre corretoras, carteira antes da watchlist e teto mensal com contador visível.
+- Reserva com limite diário e teste prévio; Selic/CDI/IPCA do Banco Central uma vez por dia; falha mantém último preço com data e aviso.
+- Fonte, data e atraso sempre visíveis; nunca "tempo real"; ativos fora da bolsa fora da conta de consultas.
+- Contagem da carteira: investimentos, caixa e proventos a receber em linhas próprias; proventos fora do total até o pagamento.
+- Cartão do topo separado em Bolsa, Renda fixa e fundo e Caixa, somando no total; ativo sem custo informado fora do resultado, sem custo inventado.
+- Documentação pública sem dados pessoais, valores, clientes, posições, imagens ou chaves.
