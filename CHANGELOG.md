@@ -76,3 +76,10 @@ Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pess
 - Impostos em tabela com vigência editável.
 - Fases 2–6 aguardando aprovação.
 - Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
+
+## 30/12/2026 — Ergonomia, visual e cotações
+- Auditoria de ergonomia mobile: alvos de toque, fonte/espaçamento, rolagem e aba principal enxuta, com detalhes no sininho de notificações.
+- Tela principal no visual de sugestão aprovado: patrimônio, rosca de entradas/despesas, cartões CPF/CNPJ e carteira, sempre com dados reais do dono.
+- Investimentos detalhado e organizado por corretora e classe, com posição a posição; redesign da aba CPF/Investimentos.
+- Integração de cotações via brapi.dev em lote, com fonte, horário e selo de atraso; chave guardada só no servidor do terminal, nunca no código ou neste repositório.
+- Documentação pública sem dados pessoais, valores, clientes, posições, imagens ou chaves.
