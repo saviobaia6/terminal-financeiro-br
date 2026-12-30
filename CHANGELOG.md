@@ -13,15 +13,15 @@ Regras permanentes: dado sempre com fonte, data/hora e status; nada simulado com
 ## 28/12/2026 — Sávio Finanças Integrado (Comandos 01–09)
 - Inventário técnico, design system azul profundo, motor decimal, tipos unificados.
 - Dashboard com ocultar valores, carteira integrada com idempotência, IA ampliada, unificação e auditoria final P0–P3.
-- Testes: 51 aprovados, 0 falhas. Firebase/PWA/Gemini não adotados, registrados sem simular.
+- Testes: Não comprovado (relatório com data, lista e resultado não publicado). Firebase/PWA/Gemini não adotados, registrados sem simular.
 
 ## 28/12/2026 — V2 a V10
 - V2/V3: refinamento visual Inter + IBM Plex Mono, mobile-first, navegação inferior, cabeçalho adaptativo.
 - Multi-corretora: seletor por instituição, retorno total, comparativo CDI/IPCA/Ibovespa, Laboratório de simulação rotulado.
-- V5: rolagem contida, gráficos reais, probabilidades com metodologia e Monte Carlo, filtros reais, alertas com rearme, relatório de auditoria. Testes 68/68.
+- V5: rolagem contida, gráficos reais, probabilidades com metodologia e Monte Carlo, filtros reais, alertas com rearme, relatório de auditoria. Testes: Não comprovado.
 - V6: importação conferida CSV/OFX com prévia e duplicidades; Drive sem conexão simulada.
 - V7: biblioteca de 15 instituições com ícone reutilizável e fallback.
-- V8: experiência mobile do Sávio Finanças IA, visual padrão Clear/Rico, seletor corrigido. Testes 71/71.
+- V8: experiência mobile do Sávio Finanças IA, visual padrão Clear/Rico, seletor corrigido. Testes: Não comprovado.
 - V9/V10: aba FINANÇAS (Salário e Rendas, Cartões, Contas, Resumo) e central INVESTIMENTOS, menu agrupado, calendário de movimentações.
 
 ## 28–29/12/2026 — Ambientes, contas e cartões
@@ -46,7 +46,7 @@ Regras permanentes: dado sempre com fonte, data/hora e status; nada simulado com
 - Geração do mês seguinte sem duplicar; edição com "Só este mês / Este e os próximos"; importação de planilha com prévia editável e anti-duplicação.
 - Despesas fixas alimentadas pelos dados do Drive; item sem valor confirmado fica "A confirmar", fora das somas.
 
-Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pessoais, saldos ou posições.
+Testes do motor financeiro: Não comprovado. Documentação pública sem dados pessoais, saldos ou posições.
 
 ## 29/12/2026 — Finance IA partes 1–7 e auditoria
 - Ambientes Pessoal, Alfa Serviços e Consolidada separados; consolidada só consulta.
@@ -81,7 +81,7 @@ Testes do motor financeiro: 93 aprovados. Documentação pública sem dados pess
 - Auditoria de ergonomia mobile: alvos de toque, fonte/espaçamento, rolagem e aba principal enxuta, com detalhes no sininho de notificações.
 - Tela principal no visual de sugestão aprovado: patrimônio, rosca de entradas/despesas, cartões CPF/CNPJ e carteira, sempre com dados reais do dono.
 - Investimentos detalhado e organizado por corretora e classe, com posição a posição; redesign da aba CPF/Investimentos.
-- Integração de cotações via brapi.dev em lote, com fonte, horário e selo de atraso; chave guardada só no servidor do terminal, nunca no código ou neste repositório.
+- Integração de cotações via brapi.dev, uma consulta por código, com fonte, horário e selo de atraso; chave guardada só no servidor do terminal, nunca no código ou neste repositório.
 - Documentação pública sem dados pessoais, valores, clientes, posições, imagens ou chaves.
 
 ## 30/12/2026 — Fontes de cotação gratuitas e cartão da carteira

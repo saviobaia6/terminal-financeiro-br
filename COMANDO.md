@@ -32,4 +32,4 @@ Use este comando para criar ou evoluir o terminal:
 | Dividendos em dólar | Dividendos + JCP, com IR e data-com |
 | Corretoras americanas | Rico, XP, Clear, Mercado Pago, BB |
 | Notícias em inglês | Notícias BR + agro (boi, soja, milho, café) |
-| Imposto americano | IR regressivo renda fixa, 15% ações/FII, isenção R$ 20 mil/mês em ações |
+| Imposto americano | IR regressivo renda fixa; venda de FII 20%, sem isenção; ações 15%, com isenção até R$ 20 mil em vendas no mês; JCP 17,5%; LCI e LCA emitidas a partir de 01/01/2027, 5% |
