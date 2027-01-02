@@ -52,3 +52,15 @@ Finance IA com ambientes separados, boletos/avisos, extrato por cartão e termin
 - Cotação com variação, máxima/mínima, fonte e selo Com atraso/Fechamento/Fechado pelo calendário da B3, nunca tempo real.
 - Tabela de impostos com vigência, editável, fora do código.
 - Fases seguintes só com aprovação. Documentação pública sem dados pessoais, valores, clientes, posições ou imagens.
+
+## Atualização 02/01/2027 — Etapa B tipografia
+
+- Etapa A aprovada: fonte Inter, tema escuro, escala de letra em rem.
+- Etapa B grupo 1 aprovado pelo usuário: Despesas, Rendas, Boletos e Calendário, só tamanhos de letra.
+- Etapa B grupo 2 aplicado e parado para conferência no celular: Início nos três ambientes, cabeçalho, menu e avisos.
+- Escala: patrimônio 1.75rem, título de tela 1.375rem, título de cartão 1.0625rem, listas/valores 1rem, secundário 0.875rem, rótulo mínimo 0.8125rem.
+- Valor nunca cortado; em tela estreita com letra Maior, menu/seletor encolhe e valor desce inteiro quando necessário.
+- Sem aba Lançar. Sem mexer cálculos, dados, lógica de rolagem ou funções nesta etapa.
+- Extratos sendo atualizados e unificados por instituição, conta corrente separada de investimento/cofrinhos, itens parciais marcados.
+- Grupos seguintes só após aprovação: Clientes/Retiradas/Gráficos/Importar/Configurações, depois Contas/Cartões e Investimentos.
+- Documentação pública sem dados pessoais, valores, clientes, posições, extratos ou chaves.
